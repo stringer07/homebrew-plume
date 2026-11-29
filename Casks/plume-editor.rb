@@ -1,6 +1,6 @@
 cask "plume-editor" do
-  version "1.0.3"
-  sha256 "587edfb445dba45bb0fc424065b899e5d701686cf73aa9d9bb89d192a42ffc8d"
+  version "1.0.4"
+  sha256 "5bef922264afdc17018d06923cc5b9f04690cbdcc2aaba1e0bcf85369e92328a"
 
   url "https://github.com/stringer07/homebrew-plume/releases/download/v#{version}/Plume-#{version}.zip"
   name "Plume"
